@@ -12,6 +12,6 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY photo_unique_bot_3.py .
+COPY bot.py .
 
-CMD ["python", "photo_unique_bot_3.py"]
+CMD ["python", "bot.py"]
